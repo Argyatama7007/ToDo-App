@@ -1,0 +1,30 @@
+body {
+    background: #f6f7fb;
+}
+
+.todo-card {
+    transition: 0.25s;
+}
+
+.todo-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.btn-primary {
+    border-radius: 12px;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+textarea, input {
+    border-radius: 10px !important;
+}
+
+.todo-card form button {
+    border-radius: 8px;
+    padding: 5px 12px;
+}
+
